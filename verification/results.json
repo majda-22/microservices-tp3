@@ -1,0 +1,78 @@
+{
+  "verified_at_utc": "2026-12-11T13:44:10Z",
+  "checks": [
+    {
+      "test": "Kafka window store is queryable",
+      "result": "PASS"
+    },
+    {
+      "test": "REST producer accepts event",
+      "result": "PASS",
+      "detail": {
+        "event": {
+          "name": "CHECK-993a17d7",
+          "user": "Majda",
+          "date": "2026-12-11T13:44:04.106897117Z",
+          "duration": 250
+        },
+        "accepted": true,
+        "topic": "T2"
+      }
+    },
+    {
+      "test": "Functional consumer receives REST event",
+      "result": "PASS"
+    },
+    {
+      "test": "Analytics event 1 accepted",
+      "result": "PASS"
+    },
+    {
+      "test": "Analytics event 2 accepted",
+      "result": "PASS"
+    },
+    {
+      "test": "Analytics event 3 accepted",
+      "result": "PASS"
+    },
+    {
+      "test": "Windowed state counts three published events",
+      "result": "PASS",
+      "detail": [
+        {
+          "page": "WINDOW-799b9d1e",
+          "windowStart": 1796996640000,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "test": "Short event accepted at ingress",
+      "result": "PASS"
+    },
+    {
+      "test": "Duration filter excludes visits under 100ms",
+      "result": "PASS"
+    },
+    {
+      "test": "Supplier produces P1 or P2 automatically",
+      "result": "PASS"
+    },
+    {
+      "test": "Invalid producer payload rejected",
+      "result": "PASS"
+    },
+    {
+      "test": "SSE delivers actual queryable state",
+      "result": "PASS"
+    },
+    {
+      "test": "OpenAPI documents producer and analytics",
+      "result": "PASS"
+    },
+    {
+      "test": "Kafka browser console responds",
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[INFO] 
+[INFO] --- spring-boot:3.3.5:repackage (repackage) @ page-event-analytics ---
+[INFO] Replacing main artifact /home/majdaal/Downloads/TPs/TP3/output/target/page-event-analytics-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/majdaal/Downloads/TPs/TP3/output/target/page-event-analytics-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:02 min
+[INFO] Finished at: 2026-12-11T12:03:31Z
+[INFO] ------------------------------------------------------------------------

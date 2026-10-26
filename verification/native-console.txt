@@ -1,0 +1,2 @@
+Majda Ait Lamouden — Kafka natif
+ZooKeeper et Kafka : validation native

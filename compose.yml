@@ -6,6 +6,7 @@ services:
       ZOOKEEPER_CLIENT_PORT: 2181
       ZOOKEEPER_TICK_TIME: 2000
       KAFKA_HEAP_OPTS: -Xms64m -Xmx128m
+      KAFKA_JVM_PERFORMANCE_OPTS: -XX:ActiveProcessorCount=2
     ports: ["127.0.0.1:2181:2181"]
     mem_limit: 256m
   kafka:
@@ -24,6 +25,7 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
       KAFKA_HEAP_OPTS: -Xms128m -Xmx256m
+      KAFKA_JVM_PERFORMANCE_OPTS: -XX:ActiveProcessorCount=2
     mem_limit: 768m
     healthcheck:
       test: ["CMD-SHELL", "kafka-topics --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
@@ -39,5 +41,5 @@ services:
       KAFKA_CLUSTERS_0_NAME: Majda-II-BDCC
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:29092
       KAFKA_CLUSTERS_0_ZOOKEEPER: zookeeper:2181
-      JAVA_OPTS: -Xms64m -Xmx192m
+      JAVA_OPTS: -Xms64m -Xmx192m -XX:ActiveProcessorCount=2
     mem_limit: 384m
